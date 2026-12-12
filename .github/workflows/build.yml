@@ -25,4 +25,4 @@ jobs:
           file: Dockerfile
           push: true
           provenance: false
-          tags: ghcr.io/${{ github.repository_owner }}/browserless-railway:2.64.2
+          tags: ghcr.io/${{ github.repository_owner }}/browserless-railway:2.66.0
